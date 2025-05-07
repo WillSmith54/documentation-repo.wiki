@@ -1,0 +1,1 @@
+This Setup Guide provides step-by-step instructions to help you get started with the project. It covers the initial setup, configuration, and essential information to ensure a smooth experience.
